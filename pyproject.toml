@@ -12,7 +12,7 @@ dependencies = [
     "ipykernel>=7.0.1",
     "jupyter>=1.1.1",
     "jupyterlab>=4.4.10",
-    "python-dotenv>=1.1.1",
+    "python-dotenv>=1.2.2",
     "fastmcp==3.0.0b1",
     "fastapi>=0.116.0",
     "uvicorn>=0.35.0",
